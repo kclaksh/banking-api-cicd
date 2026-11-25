@@ -1,0 +1,21 @@
+name: My First CI Workflow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: First step
+        run: echo "Hello from GitHub Actions"
+
+      - name: QA step
+        run: echo "Starting API automation"
+
+      - name: Quality gate example
+        run: |
+          echo "All checks passed"
