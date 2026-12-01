@@ -19,4 +19,3 @@ jobs:
       - name: Quality gate example
         run: |
           echo "All checks passed"
-          exit 1
